@@ -91,4 +91,4 @@ print_r($champion->getData());  //  Or array of all the data
  */
 ```
 
-You can get more details about these functions in [[resources and endpoints|resources-and-endpoints]] section.
+You can get more details about these functions in [[resources and endpoints|Resources-and-endpoints]] section.
