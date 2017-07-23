@@ -11,7 +11,8 @@ option, you can pass any variables to the cache provider.
 | `RiotAPI::SET_CACHE_PROVIDER` | `ICacheProvider` | `RiotAPI::CACHE_PROVIDER_FILE`, `RiotAPI::CACHE_PROVIDER_MEMCACHED`, `ICacheProvider` |
 | `RiotAPI::SET_CACHE_PROVIDER_PARAMS` | `array` | _see example below_ |
 
-**Library initialization**:
+## Library initialization
+
 ```php
 use RiotAPI\RiotAPI;
 
@@ -27,15 +28,15 @@ $api = new RiotAPI([
 ]);
 ```
 
-**Built-in providers**:
+## Built-in providers
 
-__`RiotAPI::CACHE_PROVIDER_FILE` parameters__:
+### `RiotAPI::CACHE_PROVIDER_FILE` parameters
 
 | Parameter name | Data type | Defaults | Description |
 | -------------- | --------- | -------- | ----------- |
 | `directory path` | `string` | `__DIR__ . '/cache/'` | this path will be used to store cache files |
 
-__`RiotAPI::CACHE_PROVIDER_MEMCACHED` parameters__:
+### `RiotAPI::CACHE_PROVIDER_MEMCACHED` parameters
 
 | Parameter name | Data type | Defaults | Description |
 | -------------- | --------- | -------- | ----------- |
