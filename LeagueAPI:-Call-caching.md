@@ -26,7 +26,7 @@ $callsLength = [
 ];
 ```
 
-**Library initialization**:
+## Library initialization
 
 Caching calls on all `resources` for `$TIME_LIMIT0` seconds:
 
