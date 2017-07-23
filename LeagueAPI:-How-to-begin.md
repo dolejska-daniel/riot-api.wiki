@@ -39,8 +39,8 @@ And there is a lot more what you can set when initializing the library, here is 
 | `RiotAPI::SET_STATICDATA_LINKING` | `bool` `default false` | Option to specify whether or not should StaticData linking be enabled. See [[StaticData linking|LeagueAPI:-StaticData-linking]] for more information. |
 | `RiotAPI::SET_STATICDATA_LOCALE` | `string` | This option sets language in which should StaticData be fetched. See [[StaticData linking|LeagueAPI:-StaticData-linking]] for more information. |
 | `RiotAPI::SET_STATICDATA_VERSION` | `string` | This option sets game version from which should StaticData be fetched. See [[StaticData linking|LeagueAPI:-StaticData-linking]] for more information. |
-| `RiotAPI::SET_CALLBACKS_BEFORE` | `callable`&#124;`callable[]` | Functions set in this option will be called before request is made. See [[StaticData linking|LeagueAPI:-StaticData-linking]] for more information. |
-| `RiotAPI::SET_CALLBACKS_AFTER` | `callable`&#124;`callable[]` | Functions set in this option will be called after request is made. See [callback functions](#callback-functions) for more information. |
+| `RiotAPI::SET_CALLBACKS_BEFORE` | `callable`&#124;`callable[]` | Functions set in this option will be called before request is made. See [[callback functions|LeagueAPI:-Callback-functions]] for more information. |
+| `RiotAPI::SET_CALLBACKS_AFTER` | `callable`&#124;`callable[]` | Functions set in this option will be called after request is made. See [[callback functions|LeagueAPI:-Callback-functions]] for more information. |
 
 ## Usage example
 
