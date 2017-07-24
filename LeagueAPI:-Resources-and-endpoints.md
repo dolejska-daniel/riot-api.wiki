@@ -19,7 +19,7 @@ Below you can find table of implemented API endpoints and the version in which t
 ## Resources and endpoints
 
 Below you will find tables containting `endpoint` functions for each `resource`. `resources`
-are only important when you want to use `resource` specific [[Call caching|Call-caching]].
+are only important when you want to use `resource` specific [[Call caching|LeagueAPI:-Call-caching]].
 Otherwise they doesn't play any significant role.
 
 Parameters with specified default value are optional.
