@@ -26,7 +26,7 @@ Parameters with specified default value are optional.
 
 ### Champion ![Champion endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
 
-All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_CHAMPION`.
+All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_CHAMPION`. See [usage examples for Champion resource](https://github.com/dolejska-daniel/riot-api/tree/master/examples/LeagueAPI/Champion) for more details.
 
 | Function name | Parameters | Return type |
 | ------------- | ---------- | ----------- |
@@ -35,7 +35,7 @@ All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_CHAMPION`.
 
 ### Champion Mastery ![Champion Mastery endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
 
-All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_CHAMPIONMASTERY`.
+All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_CHAMPIONMASTERY`. See [usage examples for ChampionMastery resource](https://github.com/dolejska-daniel/riot-api/tree/master/examples/LeagueAPI/ChampionMastery) for more details.
 
 | Function name | Parameters | Return type |
 | ------------- | ---------- | ----------- |
@@ -117,7 +117,7 @@ All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_STATICDATA`
 
 ### Status ![Status endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
 
-All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_STATUS`.
+All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_STATUS`. See [usage examples for Status resource](https://github.com/dolejska-daniel/riot-api/tree/master/examples/LeagueAPI/Champion) for more details.
 
 | Function name | Parameters | Return type |
 | ------------- | ---------- | ----------- |
