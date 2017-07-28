@@ -1,6 +1,7 @@
 * [[Homepage|home]]
 * __LeagueAPI__
     * [[How to begin|LeagueAPI:-How-to-begin]]
+    * [Usage examples (external)](https://github.com/dolejska-daniel/riot-api/blob/master/examples/LeagueAPI/EXAMPLES.md)
     * [[Resources and endpoints|LeagueAPI:-Resources-and-endpoints]]
     * [[Rate limiting|LeagueAPI:-Rate-limiting]]
     * [[Cache providers|LeagueAPI:-Cache-providers]]
