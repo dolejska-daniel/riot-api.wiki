@@ -121,7 +121,7 @@ All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_STATUS`.
 
 | Function name | Parameters | Return type |
 | ------------- | ---------- | ----------- |
-| `getStatusData` | - | [`Objects\ShardStatus`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/ShardStatus.php) |
+| `getStatusData` | `string $override_region = null` | [`Objects\ShardStatus`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/ShardStatus.php) |
 
 ### Summoner ![Summoner endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
 
