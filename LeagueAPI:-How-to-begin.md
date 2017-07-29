@@ -29,8 +29,7 @@ And there is a lot more what you can set when initializing the library, here is 
 | `RiotAPI::SET_VERIFY_SSL` | `bool` `default true` | Use this option to disable SSL verification. Useful when testing on localhost. Shoul not be used in production. |
 | `RiotAPI::SET_KEY_INCLUDE_TYPE` | `RiotAPI::KEY_AS_QUERY_PARAM`, `RiotAPI::KEY_AS_HEADER` | This option determines how is API key going to be included in the requests (by default `RiotAPI::KEY_AS_HEADER`). |
 | `RiotAPI::SET_INTERIM` | `bool` `default false` | By specifying this, you tell the library to be in `interim mode` and use interim-only endpoints (eg. tournament calls will be sent to stub endpoints). |
-| `RiotAPI::SET_CACHE_RATELIMIT` | `bool` `default false` | This option tells the library to take care of not exceeding your API key's rate limit by counting the requests (you should also set desired limits using `RiotAPI::SET_RATELIMITS` or `defaults` will be used). See [[rate limiting|LeagueAPI:-Rate-limiting]] for more information. |
-| `RiotAPI::SET_RATELIMITS` | `array` | Option to specify per-key API call rate limits. See [[rate limiting|LeagueAPI:-Rate-limiting]] for more information. |
+| `RiotAPI::SET_CACHE_RATELIMIT` | `bool` `default false` | This option tells the library to take care of not exceeding your API key's rate limit by counting the requests. See [[rate limiting|LeagueAPI:-Rate-limiting]] for more information. |
 | `RiotAPI::SET_CACHE_CALLS` | `bool` `default false` | This option tells the library to cache fetched data from API and to try to re-use already fetched data (you should also set option `RiotAPI::SET_CACHE_CALLS_LENGTH` to specify for how long should fetched data be stored in cache). See [[call caching|LeagueAPI:-Call-caching]] for more information. |
 | `RiotAPI::SET_CACHE_CALLS_LENGTH` | `int`&#124;`array` `default 60` | Option to specify how log should fetched data from API be saved in cache. See [[call caching|LeagueAPI:-Call-caching]] for more information. |
 | `RiotAPI::SET_CACHE_PROVIDER` | `RiotAPI::CACHE_PROVIDER_FILE`, `RiotAPI::CACHE_PROVIDER_MEMCACHED`, `ICacheProvider` | Using this option you can select from our cache providers or even provide your own. See [[cache providers|LeagueAPI:-Cache-providers]] for more information. |
@@ -91,4 +90,4 @@ print_r($champion->getData());  //  Or array of all the data
  */
 ```
 
-You can get more details about these functions in [[resources and endpoints|Resources-and-endpoints]] section.
+You can get more details about these functions in [[resources and endpoints|Resources-and-endpoints]] section. Also, you can check out more usage examples on [this page](https://github.com/dolejska-daniel/riot-api/blob/master/examples/LeagueAPI/EXAMPLES.md).
