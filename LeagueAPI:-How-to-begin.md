@@ -16,7 +16,7 @@ $api = new RiotAPI([
 ]);
 
 //  And now you are ready to rock!
-$ch = $api->getChampion(61); // Orianna <3
+$ch = $api->getStaticChampion(61); // Orianna <3
 ```
 
 And there is a lot more what you can set when initializing the library, here is a complete list:
