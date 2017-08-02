@@ -46,7 +46,7 @@ shown above. You can easily access static data properties for these objects like
 //  ...
 
 //  this call returns Objects\ChampionDto
-$champion = $api->getChampion(61);
+$champion = $api->getChampionById(61);
 
 //  accessing Objects\ChampionDto's property
 echo $champion->id; // 61
