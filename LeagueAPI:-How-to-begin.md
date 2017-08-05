@@ -90,4 +90,4 @@ print_r($champion->getData());  //  Or array of all the data
  */
 ```
 
-You can get more details about these functions in [[resources and endpoints|LeagueAPI:-Resources-and-endpoints]] section. Also, you can check out more usage examples on [this page](https://github.com/dolejska-daniel/riot-api/blob/master/examples/LeagueAPI/EXAMPLES.md).
+You can get more details about these functions in [[resources and endpoints|LeagueAPI:-Resources-and-endpoints]] section. Also, you can check out more usage examples on [this page](https://github.com/dolejska-daniel/riot-api/blob/master/examples/LeagueAPI/README.md).
