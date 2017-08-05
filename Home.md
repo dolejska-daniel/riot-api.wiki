@@ -1,4 +1,4 @@
-> Version v0.8
+> Version pre-v1.0
 
 [![Build Status](https://travis-ci.org/dolejska-daniel/riot-api.svg?branch=master)](https://travis-ci.org/dolejska-daniel/riot-api)
 [![Test Coverage](https://codeclimate.com/github/dolejska-daniel/riot-api/badges/coverage.svg)](https://codeclimate.com/github/dolejska-daniel/riot-api/coverage)
@@ -17,21 +17,19 @@ League of Legends' API. A small DataDragon API is also included.
 
 Here are some handy features:
 
-- **Rate limit caching** and limit exceeding prevention - fully automatic.
-- **Call caching** - this enables the library to re-use already fetched data within short
+- **[[Rate limit caching|LeagueAPI: Rate limiting]]** and limit exceeding prevention - fully automatic.
+- **[[Call caching|LeagueAPI: Call caching]]** - this enables the library to re-use already fetched data within short
 timespan - saving time and API rate limit.
-- **Object extensions** - you can create your own extensions for any ApiObject returned
- by the library and use custom functions defined in these extensions.
-- **StaticData linking** - library can automatically link Static Data related to your
+- **[[StaticData linking|LeagueAPI: StaticData linking]]** - library can automatically link Static Data related to your
 request right into the returned object.
-- **Custom callbacks** - you can set custom function which will be called before
+- **[[Custom callbacks|LeagueAPI: Callback functions]]** - you can set custom function which will be called before
 or after the request is processed.
-- **Object extensions** - you can implement own methods to the fetched API objects itself
+- **[[Object extensions|LeagueAPI: Extensions]]** - you can implement own methods to the fetched API objects itself
 and enable yourself to use them later to ease of your work.
 - **Interim mode** support, you are going to be able to use the API the same way
  whether your key is in `interim mode` or not (meaning you won't need to change anything
  when you jump to production).
-- **CLI supported**! You can use the library easily even in PHP CLI mode.
+- **[[CLI supported|LeagueAPI: CLI support]]**! You can use the library easily even in PHP CLI mode.
 - **Objects everywhere**! API calls return data in special objects.
 
 I would be grateful for any feedback - so if you can give me any, just do it! Also feel free
