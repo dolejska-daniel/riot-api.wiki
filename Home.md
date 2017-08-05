@@ -13,21 +13,25 @@ Welcome to Wiki for this repo!
 
 The goal of this library is to create easy-to-use
 library for anyone who might need one. This is fully object oriented API wrapper for
-League of Legends' API. A small DataDragon API is included.
+League of Legends' API. A small DataDragon API is also included.
 
 Here are some handy features:
 
-- **Rate limit caching** and limit exceeding prevention.
-- **Call caching**, enabling the library to re-use already fetched data within short timespan.
+- **Rate limit caching** and limit exceeding prevention - fully automatic.
+- **Call caching** - this enables the library to re-use already fetched data within short
+timespan - saving time and API rate limit.
 - **Object extensions** - you can create your own extensions for any ApiObject returned
  by the library and use custom functions defined in these extensions.
 - **StaticData linking** - library can automatically link Static Data related to your
 request right into the returned object.
 - **Custom callbacks** - you can set custom function which will be called before
 or after the request is processed.
+- **Object extensions** - you can implement own methods to the fetched API objects itself
+and enable yourself to use them later to ease of your work.
 - **Interim mode** support, you are going to be able to use the API the same way
  whether your key is in `interim mode` or not (meaning you won't need to change anything
  when you jump to production).
+- **CLI supported**! You can use the library easily even in PHP CLI mode.
 - **Objects everywhere**! API calls return data in special objects.
 
 I would be grateful for any feedback - so if you can give me any, just do it! Also feel free
