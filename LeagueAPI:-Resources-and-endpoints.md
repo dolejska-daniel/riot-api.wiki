@@ -117,7 +117,7 @@ All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_STATICDATA`
 
 ### Status ![Status endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
 
-All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_STATUS`. See [usage examples for Status resource](https://github.com/dolejska-daniel/riot-api/tree/master/examples/LeagueAPI/Champion) for more details.
+All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_STATUS`. See [usage examples for Status resource](https://github.com/dolejska-daniel/riot-api/tree/master/examples/LeagueAPI/Status) for more details.
 
 | Function name | Parameters | Return type |
 | ------------- | ---------- | ----------- |
