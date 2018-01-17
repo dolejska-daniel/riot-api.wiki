@@ -1,7 +1,4 @@
-This feature allows you to automatically link static data related to your request.
-This action __is time consuming__ (works well when caching call data for
-`StaticData resource`), but calls to `StaticData resource` are not counted
-to your rate limit so there is no problem in using it.
+This feature allows you to automatically link static data related to your request. Because of RiotAPI's StaticData endpoint low rate limits, this feature also requires [[call caching|LeagueAPI:-Call-caching]] to be enabled. __It is strongly recommended to use long chaching times__ for `static-data` `resource`.
 
 | Settings key | Data type | Info / Possible values |
 | -------- | --------- | --------------- |
