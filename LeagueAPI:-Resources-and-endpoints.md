@@ -13,6 +13,7 @@ Below you can find table of implemented API endpoints and the version in which t
 | Stats            | ![Stats endpoint implemented version](https://img.shields.io/badge/implemented_version-deprecated-red.svg) |
 | [Status](#status-) | ![Status endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg) |
 | [Summoner](#summoner-) | ![Summoner endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg) |
+| [Third Party Code](#third-party-code-) | ![Third Party Code endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg) |
 | [Tournament](#tournament---tournament-stub-) | ![Tournament endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg) |
 | [Tournament Stub](#tournament---tournament-stub-) | ![Tournament Stub endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg) |
 
@@ -49,7 +50,8 @@ All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_LEAGUE`.
 
 | Function name | Parameters | Return type |
 | ------------- | ---------- | ----------- |
-| `getLeaguesForSummoner` | `int $summoner_id` | [`Objects\LeagueListDto[]`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/LeagueListDto.php) |
+| `getLeagueById` | `string $league_id` | [`Objects\LeagueListDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/LeagueListDto.php) |
+| `getLeaguesForSummoner` | `int $summoner_id` | **deprecated** |
 | `getLeaguePositionsForSummoner` | `int $summoner_id` | [`Objects\LeaguePositionDto[]`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/LeaguePositionDto.php) |
 | `getLeagueChallenger` | `string $game_queue_type` | [`Objects\LeagueListDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/LeagueListDto.php) |
 | `getLeagueMaster` | `string $game_queue_type` | [`Objects\LeagueListDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/LeagueListDto.php) |
@@ -60,7 +62,7 @@ All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_MATCH`.
 
 | Function name | Parameters | Return type |
 | ------------- | ---------- | ----------- |
-| `getMatch` | `int $match_id`, `int $for_account_id = null` | [`Objects\MatchDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/MatchDto.php) |
+| `getMatch` | `int $match_id` | [`Objects\MatchDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/MatchDto.php) |
 | `getMatchByTournamentCode` | `int $match_id`, `string $tournament_code` | [`Objects\MatchDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/MatchDto.php) |
 | `getMatchIdsByTournamentCode` | `string $tournament_code` | `int[]` |
 | `getMatchlistByAccount` | `int $account_id` | [`Objects\MatchlistDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/MatchlistDto.php) |
@@ -116,6 +118,14 @@ All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_SUMMONER`.
 | `getSummoner` | `int $summoner_id` | [`Objects\SummonerDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/SummonerDto.php) |
 | `getSummonerByName` | `string $summoner_name` | [`Objects\SummonerDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/SummonerDto.php) |
 | `getSummonerByAccount` | `int $account_id` | [`Objects\SummonerDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/SummonerDto.php) |
+
+### Third Party Code ![Third Party Code endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
+
+All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_THIRD_PARTY_CODE`.
+
+| Function name | Parameters | Return type |
+| ------------- | ---------- | ----------- |
+| `getThirdPartyCodeBySummonerId` | `int $summoner_id` | `string` |
 
 ### Tournament ![Tournament endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg) & Tournament Stub ![Tournament Stub endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
 
