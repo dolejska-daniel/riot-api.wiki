@@ -10,8 +10,8 @@ time interval of `60 seconds` will be used.
 | `RiotAPI::SET_CACHE_CALLS_LENGTH` | `int`&#124;`array` | _see example below_ |
 
 `RiotAPI::SET_CACHE_CALLS_LENGTH` can either be `int` only - in that case, this time interval
-will be set onto every `resource-endpoint` or it can be `array` specifying the time interval
-separately for each `resource` - **only specified resources will be cached in this case.**
+will be set onto every `resource-endpoint` or it can be an `array` specifying the time interval
+separately for each `resource` - **only specified resources will be cached in this case**, others will remain uncached.
 
 | Variable | Data type |Info / Possible values |
 | -------- | --------- | --------------- |
@@ -58,3 +58,20 @@ $api = new RiotAPI([
 	// ...
 ]);
 ```
+
+### Default values
+
+If `RiotAPI::SET_CACHE_CALLS_LENGTH` will be left unset, library will use these default values:
+
+| Resource | Cached time |
+| -------- | ----------- |
+| `RiotAPI::RESOURCE_CHAMPION` | 10 minutes |
+| `RiotAPI::RESOURCE_CHAMPIONMASTERY` | 1 hour |
+| `RiotAPI::RESOURCE_LEAGUE` | 10 minutes |
+| `RiotAPI::RESOURCE_STATICDATA` | 24 hours |
+| `RiotAPI::RESOURCE_STATUS` | 1 minute |
+| `RiotAPI::RESOURCE_MATCH` | _uncached_ |
+| `RiotAPI::RESOURCE_SPECTATOR` | _uncached_ |
+| `RiotAPI::RESOURCE_SUMMONER` | 1 hour |
+| `RiotAPI::RESOURCE_TOURNAMENT` | _uncached_ |
+| `RiotAPI::RESOURCE_TOURNAMENT_STUB` | _uncached_ |
