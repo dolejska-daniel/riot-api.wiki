@@ -12,3 +12,4 @@
     * [[CLI support|LeagueAPI:-CLI-support]]
 * __DataDragonAPI__
     * [[How to begin|DataDragonAPI:-How-to-begin]]
+    * [[Usage example|DataDragonAPI:-Usage-example]]
