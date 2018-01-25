@@ -1,4 +1,3 @@
-# Usage example
   1. [Champion loading](#champion-loading)
   2. [Spells](#spells)
   3. [Old items](#old-items)
@@ -7,10 +6,13 @@
 
 ## Champion loading
 Let's show Orianna's loading screen image without skin and with Dark Star skin.
+
+**Source**:
 ```php
 echo DataDragonAPI::getChampionLoading('Orianna');
 echo DataDragonAPI::getChampionLoading('Orianna', 7);
 ```
+
 **Output**:
 ```html
 <img src="http://ddragon.leagueoflegends.com/cdn/img/champion/loading/Orianna_0.jpg" class="dd-icon dd-loading" alt="Orianna">
@@ -24,6 +26,7 @@ echo DataDragonAPI::getChampionLoading('Orianna', 7);
 ## Spells
 Now, let's take a look at some spells:
 
+**Source**:
 ```php
 DataDragonAPI::iniByCdn();
 echo DataDragonAPI::getSpellIcon('SummonerFlash');
@@ -48,6 +51,7 @@ echo DataDragonAPI::getSpellIcon('EzrealTrueshotBarrage');
 ## Old items
 ...a bit of nostalgia?
 
+**Source**:
 ```php
 DataDragonAPI::iniByVersion('0.151.2');
 echo DataDragonAPI::getItemIcon(3132);
@@ -70,5 +74,40 @@ echo DataDragonAPI::getItemIcon(3138);
 
 
 ## Custom attributes
+By specifying `DataDragonAPI::SET_CUSTOM_IMG_ATTRS`, we will add attributes to all generated `<img>` tags.
+
+**Source**:
+```php
+DataDragonAPI::iniByCdn([
+    DataDragonAPI::SET_CUSTOM_IMG_ATTRS => [
+        'class'       => 'class1 class2',
+        'data-toggle' => 'tooltip',
+        'title'       => 'Default title',
+    ]
+]);
+
+// no extra attributes
+echo DataDragonAPI::getSpellIcon('SummonerFlash');
+
+// one more class
+echo DataDragonAPI::getSpellIcon('SummonerFlash', [
+    'class' => 'class3',
+]);
+
+// overwriting preset attributes
+echo DataDragonAPI::getSpellIcon('SummonerFlash', [
+    'alt'   => 'Spell Flash',
+    'title' => 'Flash',
+]);
+```
+
+**Output**:
+```html
+<img class="dd-icon dd-spell class1 class2" alt="SummonerFlash" data-toggle="tooltip" title="Default title" src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/SummonerFlash.png">
+
+<img class="dd-icon dd-spell class1 class2 class3" alt="SummonerFlash" data-toggle="tooltip" title="Default title" src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/SummonerFlash.png">
+
+<img class="dd-icon dd-spell class1 class2" alt="Spell Flash" data-toggle="tooltip" title="Flash" src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/SummonerFlash.png">
+```
 
 ## Using RiotAPI objects
