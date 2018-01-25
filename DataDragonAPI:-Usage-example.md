@@ -47,7 +47,6 @@ echo DataDragonAPI::getSpellIcon('EzrealTrueshotBarrage');
 ![OrianaDetonateCommand](http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/OrianaDetonateCommand.png)
 ![EzrealTrueshotBarrage](http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/EzrealTrueshotBarrage.png)
 
-
 ## Old items
 ...a bit of nostalgia?
 
@@ -111,3 +110,26 @@ echo DataDragonAPI::getSpellIcon('SummonerFlash', [
 ```
 
 ## Using RiotAPI objects
+`DataDragonAPI` can use result objects from `RiotAPI` to easily render some assets.
+
+**Source**:
+```php
+$api = new RiotAPI([...]);
+DataDragonAPI::iniByApi($api); // you can init by anything else
+
+$orianna = $api->getStaticChampion(61, null, null, 'all');
+echo DataDragonAPI::getChampionSplashO($orianna);
+
+foreach($orianna->spells as $spell)
+    echo DataDragonAPI::getChampionSpellIconO($spell);
+```
+
+**Output**:
+```html
+<img src="http://ddragon.leagueoflegends.com/cdn/img/champion/splash/Orianna_0.jpg" class="dd-icon dd-splash" alt="Orianna">
+
+<img src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/OrianaIzunaCommand.png" class="dd-icon dd-spell" alt="OrianaIzunaCommand">
+<img src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/OrianaDissonanceCommand.png" class="dd-icon dd-spell" alt="OrianaIzunaCommand">
+<img src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/OrianaRedactCommand.png" class="dd-icon dd-spell" alt="OrianaIzunaCommand">
+<img src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/OrianaDetonateCommand.png" class="dd-icon dd-spell" alt="OrianaIzunaCommand">
+```
