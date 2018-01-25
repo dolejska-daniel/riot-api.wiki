@@ -1,4 +1,4 @@
-> Version v1.0.0
+> Version v2.0.0-rc.1
 
 [![Build Status](https://travis-ci.org/dolejska-daniel/riot-api.svg?branch=master)](https://travis-ci.org/dolejska-daniel/riot-api)
 [![Test Coverage](https://api.codeclimate.com/v1/badges/a88fdd1c70550da21538/test_coverage)](https://codeclimate.com/github/dolejska-daniel/riot-api/test_coverage)
