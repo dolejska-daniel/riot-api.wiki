@@ -73,7 +73,9 @@ echo DataDragonAPI::getItemIcon(3138);
 
 
 ## Custom attributes
-By specifying `DataDragonAPI::SET_CUSTOM_IMG_ATTRS`, we will add attributes to all generated `<img>` tags.
+By specifying `DataDragonAPI::SET_CUSTOM_IMG_ATTRS`, we can add attributes to all generated `<img>` tags.
+
+By specifying `$attributes` as well (specified when calling the function), we can override values set in `DataDragonAPI::SET_CUSTOM_IMG_ATTRS`. Only `class` attribute is concatenated and not overridden.
 
 **Source**:
 ```php
@@ -93,7 +95,7 @@ echo DataDragonAPI::getSpellIcon('SummonerFlash', [
     'class' => 'class3',
 ]);
 
-// overwriting preset attributes
+// overriding preset attributes
 echo DataDragonAPI::getSpellIcon('SummonerFlash', [
     'alt'   => 'Spell Flash',
     'title' => 'Flash',
