@@ -68,13 +68,13 @@ This method makes one static-data request through RiotAPI. Requires valid API ke
 
 ## initialize by RiotAPI StaticRealmDto object
 ```
-DataDragonAPI::initByRealmObject($region_name, $settings);
+DataDragonAPI::initByRealmObject($realm, $settings);
 
 // or just
 
-DataDragonAPI::initByRealmObject($region_name);
+DataDragonAPI::initByRealmObject($realm);
 ```
-`$region_name` is an instance of [`RiotAPI\Objects\StaticData\StaticRealmDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/StaticData/StaticRealmDto.php).
+`$realm` is an instance of [`RiotAPI\Objects\StaticData\StaticRealmDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/StaticData/StaticRealmDto.php).
 
 `$settings` is an array with custom [library settings](#library-settings).
 
