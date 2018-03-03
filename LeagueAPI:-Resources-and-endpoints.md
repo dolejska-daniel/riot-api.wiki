@@ -129,6 +129,8 @@ All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_THIRD_PARTY
 
 ### Tournament ![Tournament endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg) & Tournament Stub ![Tournament Stub endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
 
+All tournament `endpoints` are instead of `RiotAPI::SET_API_KEY` using `RiotAPI::SET_TOURNAMENT_API_KEY`. Please make sure, you set them correctly.
+
 All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_TOURNAMENT`. When using `interim mode`
 `resource` `RiotAPI::RESOURCE_TOURNAMENT_STUB` will be used instead.
 
