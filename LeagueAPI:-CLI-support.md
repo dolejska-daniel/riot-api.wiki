@@ -3,7 +3,7 @@ This feature allows you to easily use this library in CLI mode. Below you can se
 ## Usage
 
 ```bash
-php ./RiotAPICLI.php [method name] [method params] [cli opts]
+php7.0 RiotAPICLI.php [method name] [method params] [cli opts]
 ```
 
 `method name` argument is name of the function you want to call, `method params` are space separated parameters for called function. For more information regarding methods and its parameters see [[resources and endpoints|LeagueAPI:-Resources-and-endpoints]] page.
@@ -31,7 +31,7 @@ config.json:
 #### Usage
 This example will call getChampions library function and it will output the result to `stdout`. In this case, `config.json` is located in the same directory as `RiotAPICLI.php` - that won't usually be the case, so you will have to provide an absolute path to it.
 
-```shell
+```bash
 php7.0 RiotAPICLI.php getChampions --config config.json
 ```
 
