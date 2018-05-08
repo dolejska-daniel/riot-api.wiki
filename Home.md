@@ -1,4 +1,4 @@
-> Version v2.0.0-rc.1
+> Version v2.0.0
 
 [![Build Status](https://travis-ci.org/dolejska-daniel/riot-api.svg?branch=master)](https://travis-ci.org/dolejska-daniel/riot-api)
 [![Test Coverage](https://api.codeclimate.com/v1/badges/a88fdd1c70550da21538/test_coverage)](https://codeclimate.com/github/dolejska-daniel/riot-api/test_coverage)
@@ -32,17 +32,10 @@ and enable yourself to use them later to ease of your work.
 - **[[CLI supported|LeagueAPI: CLI support]]**! You can use the library easily even in PHP CLI mode.
 - **Objects everywhere**! API calls return data in special objects.
 
-I would be grateful for any feedback - so if you can give me any, just do it! Also feel free
-to send pull requests if you find anything that is worth improving!
+I would be grateful for any feedback - so if you can give me any, just do it! Also feel free to send pull requests if you find anything that is worth improving!
 
 Please, read on :)
 
 ## Downloading
 
-The easiest way to get this library is to use [Composer](https://getcomposer.org/). While
-having Composer installed it takes only `composer require dolejska-daniel/riot-api` to
-get the library ready!
-
-If you are not fan of Composer, you can download [whole repository in .zip archive](https://github.com/dolejska-daniel/riot-api/archive/master.zip)
-or clone the repository using Git - `git clone https://github.com/dolejska-daniel/riot-api`.
-_But in this case, you will have to create your own autoload function._
+The easiest way to get this library is to use [Composer](https://getcomposer.org/). While having Composer installed it takes only `composer require dolejska-daniel/riot-api` in your projects directory, to get the library ready!
