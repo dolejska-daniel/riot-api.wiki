@@ -12,4 +12,5 @@
     * [[CLI support|LeagueAPI:-CLI-support]]
 * __DataDragonAPI__
     * [[How to begin|DataDragonAPI:-How-to-begin]]
+    * [Usage examples (external)](https://github.com/dolejska-daniel/riot-api/blob/master/examples/DataDragonAPI/README.md)
     * [[Usage example|DataDragonAPI:-Usage-example]]
