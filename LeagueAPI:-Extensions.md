@@ -1,21 +1,23 @@
-Using extensions for ApiObjects is useful tool, allowing implementation
-of your own methods into the ApiObjects itself. Extensions are enabled by
-using settings option `RiotAPI::SET_EXTENSIONS` when initializing the library.
+> Version v3.0.0-rc.1
 
-Any extending class must implement `Objects\IApiObjectExtension`. Only class names
-are provided, no instances required. Extension will be initialized (instantiated)
-when object is being initialized.
+Using extensions for ApiObjects is useful tool, allowing implementation of your own methods into the ApiObjects itself. 
+Extensions are enabled by using settings option `LeagueAPI::SET_EXTENSIONS` when initializing the library.
+
+Any extending class must implement `Objects\IApiObjectExtension`.
+Only class names are provided, no instances required.
+Extension will be initialized (instantiated) when object is being initialized.
 
 ## Library initialization
+_This specific example no longer works, but Extensions feature still works the same way..._
 
 ```php
-use RiotAPI\RiotAPI;
-use RiotAPI\Objects;
-use RiotAPI\Extensions;
+use RiotAPI\LeagueAPI\LeagueAPI;
+use RiotAPI\LeagueAPI\Objects;
+use RiotAPI\LeagueAPI\Extensions;
 
-$api = new RiotAPI([
+$api = new LeagueAPI([
 	// ...
-	RiotAPI::SET_EXTENSIONS => [
+	LeagueAPI::SET_EXTENSIONS => [
 		Objects\MasteryPagesDto::class => Extensions\MasteryPagesDtoExtension::class,
 		//  API_OBJECT_TO_BE_EXTENDED  => EXTENDING_CLASS,
 	],
@@ -39,6 +41,4 @@ if ($page = $masteryPages->getPageByName('MasterPageName'))
 }
 ```
 
-On initialization the extension class is provided with `Objects\IApiObject` reference
-(in example case above it would be `Objects\MasteryPagesDto`) and `RiotAPI` instance
-reference.
+On initialization the extension class is provided with `Objects\IApiObject` reference (in example case above it would be `Objects\MasteryPagesDto`) and `LeagueAPI` instance reference.
