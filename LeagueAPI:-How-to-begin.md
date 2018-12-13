@@ -35,6 +35,8 @@ And there is a lot more what you can set when initializing the library, here is 
 | `RiotAPI::SET_CACHE_PROVIDER` | `RiotAPI::CACHE_PROVIDER_FILE`, `RiotAPI::CACHE_PROVIDER_MEMCACHED`, `ICacheProvider` | Using this option you can select from our cache providers or even provide your own. See [[cache providers|LeagueAPI:-Cache-providers]] for more information. |
 | `RiotAPI::SET_CACHE_PROVIDER_PARAMS` | `array` | These are parameters, that will be passed to the CacheProvider on it's initialization. See [[cache providers|LeagueAPI:-Cache-providers]] for more information. |
 | `RiotAPI::SET_EXTENSIONS` | `array` | This option contains extensions for any ApiObject. See [[extensions|LeagueAPI:-Extensions]] for more information. |
+| `RiotAPI::SET_DATADRAGON_INIT` | `bool` `default false` | Option to specify whether or not should library initialize DataDragonAPI itself. Initialized DataDragonAPI is required for StaticData calls. |
+| `RiotAPI::SET_DATADRAGON_PARAMS` | `array` `default []` | This option specifies parameters passed to DataDragonAPI when initialized by RiotAPI (happens when `RiotAPI::SET_DATADRAGON_INIT` is `true`). |
 | `RiotAPI::SET_STATICDATA_LINKING` | `bool` `default false` | Option to specify whether or not should StaticData linking be enabled. See [[StaticData linking|LeagueAPI:-StaticData-linking]] for more information. |
 | `RiotAPI::SET_STATICDATA_LOCALE` | `string` | This option sets language in which should StaticData be fetched. See [[StaticData linking|LeagueAPI:-StaticData-linking]] for more information. |
 | `RiotAPI::SET_STATICDATA_VERSION` | `string` | This option sets game version from which should StaticData be fetched. See [[StaticData linking|LeagueAPI:-StaticData-linking]] for more information. |
