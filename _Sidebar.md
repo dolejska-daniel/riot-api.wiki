@@ -3,6 +3,7 @@
     * [[How to begin|LeagueAPI:-How-to-begin]]
     * [Usage examples (external)](https://github.com/dolejska-daniel/riot-api/blob/master/examples/LeagueAPI/README.md)
     * [[Resources and endpoints|LeagueAPI:-Resources-and-endpoints]]
+    * [[StaticData endpoints|LeagueAPI:-StaticData-endpoints]]
     * [[Rate limiting|LeagueAPI:-Rate-limiting]]
     * [[Cache providers|LeagueAPI:-Cache-providers]]
     * [[Call caching|LeagueAPI:-Call-caching]]
