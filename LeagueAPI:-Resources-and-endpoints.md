@@ -1,3 +1,5 @@
+> Version v3.0.0-rc.1
+
 Below you can find table of implemented API endpoints and the version in which they are currently implemented.
 
 | Resource         | Status |
@@ -9,13 +11,13 @@ Below you can find table of implemented API endpoints and the version in which t
 | [Match](https://github.com/dolejska-daniel/riot-api/wiki/LeagueAPI:-Resources-and-endpoints#match-) | ![Match resource implemented version](https://img.shields.io/badge/implemented_version-v4-brightgreen.svg) |
 | Runes | ![Runes resource implemented version](https://img.shields.io/badge/implemented_version-deprecated-red.svg) |
 | [Spectator](https://github.com/dolejska-daniel/riot-api/wiki/LeagueAPI:-Resources-and-endpoints#spectator-) | ![Spectator resource implemented version](https://img.shields.io/badge/implemented_version-v4-brightgreen.svg) |
-| [Static Data](https://github.com/dolejska-daniel/riot-api/wiki/LeagueAPI:-Resources-and-endpoints#static-data-) | ![Static Data resource implemented version](https://img.shields.io/badge/implemented_version-_broken-red.svg) |
+| [Static Data](https://github.com/dolejska-daniel/riot-api/wiki/LeagueAPI:-Resources-and-endpoints#static-data-) | ![Static Data resource implemented version](https://img.shields.io/badge/implemented_version-_working-brightgreen.svg) |
 | Stats | ![Stats endpoint implemented version](https://img.shields.io/badge/implemented_version-deprecated-red.svg) |
 | [Status](https://github.com/dolejska-daniel/riot-api/wiki/LeagueAPI:-Resources-and-endpoints#status-) | ![Status resource implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg) |
 | [Summoner](https://github.com/dolejska-daniel/riot-api/wiki/LeagueAPI:-Resources-and-endpoints#summoner-) | ![Summoner resource implemented version](https://img.shields.io/badge/implemented_version-v4-brightgreen.svg) |
 | [Third Party Code](https://github.com/dolejska-daniel/riot-api/wiki/LeagueAPI%3A-Resources-and-endpoints#third-party-code-) | ![Third Party Code endpoint implemented version](https://img.shields.io/badge/implemented_version-v4-brightgreen.svg) |
-| [Tournament](https://github.com/dolejska-daniel/riot-api/wiki/LeagueAPI:-Resources-and-endpoints#tournament---tournament-stub-) | ![Tournament resource implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg) |
-| [Tournament Stub](https://github.com/dolejska-daniel/riot-api/wiki/LeagueAPI:-Resources-and-endpoints#tournament---tournament-stub-) | ![Tournament Stub resource implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg) |
+| [Tournament](https://github.com/dolejska-daniel/riot-api/wiki/LeagueAPI:-Resources-and-endpoints#tournament---tournament-stub-) | ![Tournament resource implemented version](https://img.shields.io/badge/implemented_version-v4-brightgreen.svg) |
+| [Tournament Stub](https://github.com/dolejska-daniel/riot-api/wiki/LeagueAPI:-Resources-and-endpoints#tournament---tournament-stub-) | ![Tournament Stub resource implemented version](https://img.shields.io/badge/implemented_version-v4-brightgreen.svg) |
 
 ## Resources and endpoints
 
@@ -25,48 +27,38 @@ Otherwise they doesn't play any significant role.
 
 Parameters with specified default value are optional.
 
-### Champion ![Champion endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
+### Champion
+All these functions are `endpoints` of `resource` `LeagueAPI::RESOURCE_CHAMPION`. See [usage examples for Champion resource](https://github.com/dolejska-daniel/riot-api/tree/master/examples/LeagueAPI/Champion) for more details.
 
-All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_CHAMPION`. See [usage examples for Champion resource](https://github.com/dolejska-daniel/riot-api/tree/master/examples/LeagueAPI/Champion) for more details.
+### Champion Mastery
+All these functions are `endpoints` of `resource` `LeagueAPI::RESOURCE_CHAMPIONMASTERY`. See [usage examples for ChampionMastery resource](https://github.com/dolejska-daniel/riot-api/tree/master/examples/LeagueAPI/ChampionMastery) for more details.
 
-### Champion Mastery ![Champion Mastery endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
+### League
+All these functions are `endpoints` of `resource` `LeagueAPI::RESOURCE_LEAGUE`.
 
-All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_CHAMPIONMASTERY`. See [usage examples for ChampionMastery resource](https://github.com/dolejska-daniel/riot-api/tree/master/examples/LeagueAPI/ChampionMastery) for more details.
+### Match
+All these functions are `endpoints` of `resource` `LeagueAPI::RESOURCE_MATCH`.
 
-### League ![League endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
+### Spectator
+All these functions are `endpoints` of `resource` `LeagueAPI::RESOURCE_SPECTATOR`.
 
-All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_LEAGUE`.
+### Static Data
+All these functions are `endpoints` of `resource` `LeagueAPI::RESOURCE_STATICDATA`.
 
-### Match ![Match endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
+### Status
+All these functions are `endpoints` of `resource` `LeagueAPI::RESOURCE_STATUS`. See [usage examples for Status resource](https://github.com/dolejska-daniel/riot-api/tree/master/examples/LeagueAPI/Status) for more details.
 
-All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_MATCH`.
+### Summoner
+All these functions are `endpoints` of `resource` `LeagueAPI::RESOURCE_SUMMONER`.
 
-### Spectator ![Spectator endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
+### Third Party Code
+All these functions are `endpoints` of `resource` `LeagueAPI::RESOURCE_THIRD_PARTY_CODE`.
 
-All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_SPECTATOR`.
+### Tournament
+All tournament `endpoints` are instead of `LeagueAPI::SET_KEY` using `LeagueAPI::SET_TOURNAMENT_KEY`. Please make sure, you set them correctly.
 
-### Static Data ![Static Data endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
-
-All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_STATICDATA`.
-
-### Status ![Status endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
-
-All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_STATUS`. See [usage examples for Status resource](https://github.com/dolejska-daniel/riot-api/tree/master/examples/LeagueAPI/Status) for more details.
-
-### Summoner ![Summoner endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
-
-All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_SUMMONER`.
-
-### Third Party Code ![Third Party Code endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
-
-All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_THIRD_PARTY_CODE`.
-
-### Tournament ![Tournament endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg) & Tournament Stub ![Tournament Stub endpoint implemented version](https://img.shields.io/badge/implemented_version-v3-brightgreen.svg)
-
-All tournament `endpoints` are instead of `RiotAPI::SET_KEY` using `RiotAPI::SET_TOURNAMENT_KEY`. Please make sure, you set them correctly.
-
-All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_TOURNAMENT`. When using `interim mode`
-`resource` `RiotAPI::RESOURCE_TOURNAMENT_STUB` will be used instead.
+All these functions are `endpoints` of `resource` `LeagueAPI::RESOURCE_TOURNAMENT`. When using `interim mode`
+`resource` `LeagueAPI::RESOURCE_TOURNAMENT_STUB` will be used instead.
 
 **Only these functions are available in** `interim mode`:
 - `createTournamentCodes`
@@ -74,19 +66,17 @@ All these functions are `endpoints` of `resource` `RiotAPI::RESOURCE_TOURNAMENT`
 - `createTournament`
 - `getTournamentLobbyEvents`
 
-Other functions will throw [`Exceptions\RequestException`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Exceptions/RequestException.php)
+Other functions will throw [`Exceptions\RequestException`](https://github.com/dolejska-daniel/riot-api/blob/master/src/LeagueAPI/Exceptions/RequestException.php)
 when used in `interim mode`.
 
 **Using special objects in requests**:
 
-[`Objects\TournamentCodeParameters`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/TournamentCodeParameters.php) and [`Objects\SummonerIdParams`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/SummonerIdParams.php):
+[`Objects\TournamentCodeParameters`](https://github.com/dolejska-daniel/riot-api/blob/master/src/LeagueAPI/Objects/TournamentCodeParameters.php) and [`Objects\SummonerIdParams`](https://github.com/dolejska-daniel/riot-api/blob/master/src/LeagueAPI/Objects/SummonerIdParams.php):
 
 ```php
 //  ...
 $codeParams = new Objects\TournamentCodeParameters([
-	'allowedSummonerIds' => new Objects\SummonerIdParams([
-		'participants' => [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 ],
-	]),
+	'allowedSummonerIds' => [ "...", ... ],
 	'mapType'       => 'SUMMONERS_RIFT',
 	'pickType'      => 'ALL_RANDOM',
 	'spectatorType' => 'ALL',
@@ -96,12 +86,12 @@ $codeParams = new Objects\TournamentCodeParameters([
 $codes = $api->createTournamentCodes($tournament_id, $count, $codeParams);
 ```
 
-[`Objects\TournamentCodeUpdateParameters`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/TournamentCodeUpdateParameters.php):
+[`Objects\TournamentCodeUpdateParameters`](https://github.com/dolejska-daniel/riot-api/blob/master/src/LeagueAPI/Objects/TournamentCodeUpdateParameters.php):
 
 ```php
 //  ...
 $codeParams = new Objects\TournamentCodeUpdateParameters([
-	'allowedParticipants' => implode(',', [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 ]),
+	'allowedParticipants' => implode(',', [ "...", ... ]),
 	'mapType'             => 'SUMMONERS_RIFT',
 	'pickType'            => 'ALL_RANDOM',
 	'spectatorType'       => 'ALL',
@@ -111,7 +101,7 @@ $codeParams = new Objects\TournamentCodeUpdateParameters([
 $api->editTournamentCode($tournament_code, $codeParams);
 ```
 
-[`Objects\ProviderRegistrationParameters`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/ProviderRegistrationParameters.php):
+[`Objects\ProviderRegistrationParameters`](https://github.com/dolejska-daniel/riot-api/blob/master/src/LeagueAPI/Objects/ProviderRegistrationParameters.php):
 
 ```php
 //  ...
@@ -123,7 +113,7 @@ $providerParams = new Objects\ProviderRegistrationParameters([
 $provider_id = $api->createTournamentProvider($providerParams);
 ```
 
-[`Objects\TournamentRegistrationParameters`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/TournamentRegistrationParameters.php):
+[`Objects\TournamentRegistrationParameters`](https://github.com/dolejska-daniel/riot-api/blob/master/src/LeagueAPI/Objects/TournamentRegistrationParameters.php):
 
 ```php
 //  ...
@@ -132,5 +122,5 @@ $tournamentParams = new Objects\TournamentRegistrationParameters([
 	'name'       => $tournament_name,
 ]);
 
-$provider_id = $api->createTournament($tournamentParams);
+$tournament_id = $api->createTournament($tournamentParams);
 ```
