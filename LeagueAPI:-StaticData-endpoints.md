@@ -13,7 +13,7 @@ You can initialize DataDragon by yourself (see [[How to begin with DataDragonAPI
 ## Library initialization
 
 ```php
-use RiotAPI\LeagueAPI;
+use RiotAPI\LeagueAPI\LeagueAPI;
 
 $api = new LeagueAPI([
 	// ...
@@ -26,8 +26,8 @@ And that's all what's necessary for StaticData calls to be available through Lea
 
 You can also provide DataDragonAPI with any parameters you wish:
 ```php
-use RiotAPI\DataDragonAPI;
-use RiotAPI\LeagueAPI;
+use RiotAPI\DataDragonAPI\DataDragonAPI;
+use RiotAPI\LeagueAPI\LeagueAPI;
 
 $api = new LeagueAPI([
 	// ...
