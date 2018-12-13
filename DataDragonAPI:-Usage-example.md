@@ -22,7 +22,8 @@ echo DataDragonAPI::getChampionLoading('Orianna', 7);
 <img alt="Orianna" class="dd-icon dd-loading" src="http://ddragon.leagueoflegends.com/cdn/img/champion/loading/Orianna_7.jpg">
 ```
 
-**Render**:<br>
+**Render**:
+
 ![Orianna](http://ddragon.leagueoflegends.com/cdn/img/champion/loading/Orianna_0.jpg)
 ![Dark Star Orianna](http://ddragon.leagueoflegends.com/cdn/img/champion/loading/Orianna_7.jpg)
 
@@ -47,7 +48,8 @@ echo DataDragonAPI::getSpellIcon('EzrealR');
 <img alt="EzrealR" class="dd-icon dd-spell" src="http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/EzrealR.png">
 ```
 
-**Render**:<br>
+**Render**:
+
 ![SummonerFlash](http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/SummonerFlash.png)
 ![OrianaDetonateCommand](http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/OrianaDetonateCommand.png)
 ![EzrealTrueshotBarrage](http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/EzrealR.png)
@@ -73,7 +75,8 @@ echo DataDragonAPI::getItemIcon(3138);
 <img alt="3138" class="dd-icon dd-item" src="http://ddragon.leagueoflegends.com/cdn/0.151.2/img/item/3138.png">
 ```
 
-**Render**:<br>
+**Render**:
+
 ![Heart of Gold](http://ddragon.leagueoflegends.com/cdn/0.151.2/img/item/3132.png)
 ![Madred's Bloodrazor](http://ddragon.leagueoflegends.com/cdn/0.151.2/img/item/3126.png)
 ![Leviathan](http://ddragon.leagueoflegends.com/cdn/0.151.2/img/item/3138.png)
@@ -120,7 +123,8 @@ echo DataDragonAPI::getSpellIcon('SummonerFlash', [
 <img alt="Spell Flash" title="Flash" class="dd-icon dd-icon-spell" src="https://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/SummonerFlash.png">
 ```
 
-**Render**:<br>
+**Render**:
+
 ![SummonerFlash](https://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/SummonerFlash.png)
 ![SummonerFlash](https://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/SummonerFlash.png)
 ![Spell Flash](https://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/SummonerFlash.png)
@@ -155,7 +159,8 @@ foreach($orianna->spells as $spell)
 <img src="http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/OrianaDetonateCommand.png" class="dd-icon dd-spell" alt="OrianaDetonateCommand">
 ```
 
-**Render**:<br>
+**Render**:
+
 ![Orianna](https://ddragon.leagueoflegends.com/cdn/8.24.1/img/champion/Orianna.png)
 <br>
 ![OrianaIzunaCommand](http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/OrianaIzunaCommand.png)
