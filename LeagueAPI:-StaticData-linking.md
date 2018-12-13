@@ -1,6 +1,8 @@
 > Version v3.0.0-rc.1
 
-This feature allows you to automatically link StaticData related to your request. This feature uses StaticData loaded through DataDragonAPI - **it either requires DataDragonAPI to be initialized or `LeagueAPI::SET_DATADRAGON_INIT` option set to `true`**. For more information about DataDragonAPI initialization by `LeagueAPI` please see [[call caching|LeagueAPI:-StaticData-endpoints]].
+This feature allows you to automatically link StaticData related to your request.
+This feature uses StaticData loaded through DataDragonAPI - **it either requires DataDragonAPI to be initialized or `LeagueAPI::SET_DATADRAGON_INIT` option set to `true`**.
+For more information about DataDragonAPI initialization by `LeagueAPI` please see [[call caching|LeagueAPI:-StaticData-endpoints]].
 
 | Settings key | Data type | Info / Possible values |
 | -------- | --------- | --------------- |
@@ -23,7 +25,7 @@ Only objects shown in table below will be used for automatic static data linking
 ## Library initialization
 
 ```php
-use RiotAPI\LeagueAPI;
+use RiotAPI\LeagueAPI\LeagueAPI;
 
 $api = new LeagueAPI([
 	// ...
