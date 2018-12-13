@@ -2,7 +2,7 @@
 
 This feature allows you to automatically link StaticData related to your request.
 This feature uses StaticData loaded through DataDragonAPI - **it either requires DataDragonAPI to be initialized or `LeagueAPI::SET_DATADRAGON_INIT` option set to `true`**.
-For more information about DataDragonAPI initialization by `LeagueAPI` please see [[call caching|LeagueAPI:-StaticData-endpoints]].
+For more information about DataDragonAPI initialization by `LeagueAPI` please see [[StaticData endpoints|LeagueAPI:-StaticData-endpoints]] page.
 
 | Settings key | Data type | Info / Possible values |
 | -------- | --------- | --------------- |
