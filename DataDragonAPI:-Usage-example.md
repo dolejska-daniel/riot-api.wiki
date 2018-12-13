@@ -1,8 +1,11 @@
+> Version v3.0.0-rc.1
+
   1. [Champion loading](#champion-loading)
   2. [Spells](#spells)
   3. [Old items](#old-items)
   4. [Custom attributes](#custom-attributes)
-  4. [Using RiotAPI objects](#using-riotapi-objects)
+  5. [Using RiotAPI objects](#using-riotapi-objects)
+
 
 ## Champion loading
 Let's show Orianna's loading screen image without skin and with Dark Star skin.
@@ -15,44 +18,49 @@ echo DataDragonAPI::getChampionLoading('Orianna', 7);
 
 **Output**:
 ```html
-<img src="http://ddragon.leagueoflegends.com/cdn/img/champion/loading/Orianna_0.jpg" class="dd-icon dd-loading" alt="Orianna">
-<img src="http://ddragon.leagueoflegends.com/cdn/img/champion/loading/Orianna_7.jpg" class="dd-icon dd-loading" alt="Orianna">
+<img alt="Orianna" class="dd-icon dd-loading" src="http://ddragon.leagueoflegends.com/cdn/img/champion/loading/Orianna_0.jpg">
+<img alt="Orianna" class="dd-icon dd-loading" src="http://ddragon.leagueoflegends.com/cdn/img/champion/loading/Orianna_7.jpg">
 ```
-**Render**:
 
+**Render**:<br>
 ![Orianna](http://ddragon.leagueoflegends.com/cdn/img/champion/loading/Orianna_0.jpg)
 ![Dark Star Orianna](http://ddragon.leagueoflegends.com/cdn/img/champion/loading/Orianna_7.jpg)
+
 
 ## Spells
 Now, let's take a look at some spells:
 
 **Source**:
 ```php
-DataDragonAPI::iniByCdn();
+use RiotAPI\DataDragonAPI\DataDragonAPI;
+
+DataDragonAPI::initByCdn();
 echo DataDragonAPI::getSpellIcon('SummonerFlash');
 echo DataDragonAPI::getSpellIcon('OriannaDetonateCommand');
-echo DataDragonAPI::getSpellIcon('EzrealTrueshotBarrage');
+echo DataDragonAPI::getSpellIcon('EzrealR');
 ```
 
 **Output**:
 ```html
-<img src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/SummonerFlash.png" class="dd-icon dd-spell" alt="SummonerFlash">
-<img src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/OrianaDetonateCommand.png" class="dd-icon dd-spell" alt="OrianaDetonateCommand">
-<img src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/EzrealTrueshotBarrage.png" class="dd-icon dd-spell" alt="EzrealTrueshotBarrage">
+<img alt="SummonerFlash" class="dd-icon dd-spell" src="http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/SummonerFlash.png">
+<img alt="OrianaDetonateCommand" class="dd-icon dd-spell" src="http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/OrianaDetonateCommand.png">
+<img alt="EzrealR" class="dd-icon dd-spell" src="http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/EzrealR.png">
 ```
 
-**Render**:
+**Render**:<br>
+![SummonerFlash](http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/SummonerFlash.png)
+![OrianaDetonateCommand](http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/OrianaDetonateCommand.png)
+![EzrealTrueshotBarrage](http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/EzrealR.png)
 
-![SummonerFlash](http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/SummonerFlash.png)
-![OrianaDetonateCommand](http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/OrianaDetonateCommand.png)
-![EzrealTrueshotBarrage](http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/EzrealTrueshotBarrage.png)
 
 ## Old items
 ...a bit of nostalgia?
 
 **Source**:
 ```php
-DataDragonAPI::iniByVersion('0.151.2');
+use RiotAPI\DataDragonAPI\DataDragonAPI;
+
+DataDragonAPI::initByVersion('0.151.2');
 echo DataDragonAPI::getItemIcon(3132);
 echo DataDragonAPI::getItemIcon(3126);
 echo DataDragonAPI::getItemIcon(3138);
@@ -60,13 +68,12 @@ echo DataDragonAPI::getItemIcon(3138);
 
 **Output**:
 ```html
-<img src="http://ddragon.leagueoflegends.com/cdn/0.151.2/img/item/3132.png" class="dd-icon dd-item" alt="3132">
-<img src="http://ddragon.leagueoflegends.com/cdn/0.151.2/img/item/3126.png" class="dd-icon dd-item" alt="3126">
-<img src="http://ddragon.leagueoflegends.com/cdn/0.151.2/img/item/3138.png" class="dd-icon dd-item" alt="3138">
+<img alt="3132" class="dd-icon dd-item" src="http://ddragon.leagueoflegends.com/cdn/0.151.2/img/item/3132.png">
+<img alt="3126" class="dd-icon dd-item" src="http://ddragon.leagueoflegends.com/cdn/0.151.2/img/item/3126.png">
+<img alt="3138" class="dd-icon dd-item" src="http://ddragon.leagueoflegends.com/cdn/0.151.2/img/item/3138.png">
 ```
 
-**Render**:
-
+**Render**:<br>
 ![Heart of Gold](http://ddragon.leagueoflegends.com/cdn/0.151.2/img/item/3132.png)
 ![Madred's Bloodrazor](http://ddragon.leagueoflegends.com/cdn/0.151.2/img/item/3126.png)
 ![Leviathan](http://ddragon.leagueoflegends.com/cdn/0.151.2/img/item/3138.png)
@@ -79,7 +86,9 @@ By specifying `$attributes` as well (specified when calling the function), we ca
 
 **Source**:
 ```php
-DataDragonAPI::iniByCdn([
+use RiotAPI\DataDragonAPI\DataDragonAPI;
+
+DataDragonAPI::initByCdn([
     DataDragonAPI::SET_CUSTOM_IMG_ATTRS => [
         'class'       => 'class1 class2',
         'data-toggle' => 'tooltip',
@@ -104,23 +113,33 @@ echo DataDragonAPI::getSpellIcon('SummonerFlash', [
 
 **Output**:
 ```html
-<img class="dd-icon dd-spell class1 class2" alt="SummonerFlash" data-toggle="tooltip" title="Default title" src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/SummonerFlash.png">
+<img alt="SummonerFlash" class="dd-icon dd-icon-spell" src="https://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/SummonerFlash.png">
 
-<img class="dd-icon dd-spell class1 class2 class3" alt="SummonerFlash" data-toggle="tooltip" title="Default title" src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/SummonerFlash.png">
+<img alt="SummonerFlash" class="dd-icon dd-icon-spell class3" src="https://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/SummonerFlash.png">
 
-<img class="dd-icon dd-spell class1 class2" alt="Spell Flash" data-toggle="tooltip" title="Flash" src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/SummonerFlash.png">
+<img alt="Spell Flash" title="Flash" class="dd-icon dd-icon-spell" src="https://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/SummonerFlash.png">
 ```
+
+**Render**:<br>
+![SummonerFlash](https://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/SummonerFlash.png)
+![SummonerFlash](https://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/SummonerFlash.png)
+![Spell Flash](https://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/SummonerFlash.png)
+
 
 ## Using RiotAPI objects
 `DataDragonAPI` can use result objects from `RiotAPI` to easily render some assets.
 
 **Source**:
 ```php
-$api = new RiotAPI([...]);
-DataDragonAPI::iniByApi($api); // you can init by anything else
+use RiotAPI\LeagueAPI\LeagueAPI;
+use RiotAPI\DataDragonAPI\DataDragonAPI;
 
-$orianna = $api->getStaticChampion(61, null, null, 'all');
+$api = new LeagueAPI([...]);
+DataDragonAPI::initByApi($api); // you can init by anything else
+
+$orianna = $api->getStaticChampion(61, true);
 echo DataDragonAPI::getChampionSplashO($orianna);
+echo "<br>";
 
 foreach($orianna->spells as $spell)
     echo DataDragonAPI::getChampionSpellIconO($spell);
@@ -128,10 +147,18 @@ foreach($orianna->spells as $spell)
 
 **Output**:
 ```html
-<img src="http://ddragon.leagueoflegends.com/cdn/img/champion/splash/Orianna_0.jpg" class="dd-icon dd-splash" alt="Orianna">
-
-<img src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/OrianaIzunaCommand.png" class="dd-icon dd-spell" alt="OrianaIzunaCommand">
-<img src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/OrianaDissonanceCommand.png" class="dd-icon dd-spell" alt="OrianaDissonanceCommand">
-<img src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/OrianaRedactCommand.png" class="dd-icon dd-spell" alt="OrianaRedactCommand">
-<img src="http://ddragon.leagueoflegends.com/cdn/8.2.1/img/spell/OrianaDetonateCommand.png" class="dd-icon dd-spell" alt="OrianaDetonateCommand">
+<img alt="Orianna" class="dd-icon dd-icon-champ  " src="https://ddragon.leagueoflegends.com/cdn/8.24.1/img/champion/Orianna.png">
+<br>
+<img src="http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/OrianaIzunaCommand.png" class="dd-icon dd-spell" alt="OrianaIzunaCommand">
+<img src="http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/OrianaDissonanceCommand.png" class="dd-icon dd-spell" alt="OrianaDissonanceCommand">
+<img src="http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/OrianaRedactCommand.png" class="dd-icon dd-spell" alt="OrianaRedactCommand">
+<img src="http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/OrianaDetonateCommand.png" class="dd-icon dd-spell" alt="OrianaDetonateCommand">
 ```
+
+**Render**:<br>
+![Orianna](https://ddragon.leagueoflegends.com/cdn/8.24.1/img/champion/Orianna.png)
+<br>
+![OrianaIzunaCommand](http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/OrianaIzunaCommand.png)
+![OrianaDissonanceCommand](http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/OrianaDissonanceCommand.png)
+![OrianaRedactCommand](http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/OrianaRedactCommand.png)
+![OrianaDetonateCommand](http://ddragon.leagueoflegends.com/cdn/8.24.1/img/spell/OrianaDetonateCommand.png)
