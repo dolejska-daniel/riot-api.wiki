@@ -1,27 +1,23 @@
-This feature allows you to automatically link static data related to your request. Because of RiotAPI's StaticData endpoint low rate limits, this feature also requires [[call caching|LeagueAPI:-Call-caching]] to be enabled. __It is strongly recommended to use long caching times__ for `static-data` `resource`.
+> Version v3.0.0-rc.1
+
+This feature allows you to automatically link StaticData related to your request. This feature uses StaticData loaded through DataDragonAPI - **it either requires DataDragonAPI to be initialized or `RiotAPI::SET_DATADRAGON_INIT` option set to `true`**. For more information about DataDragonAPI initialization by `RiotAPI` please see [[call caching|LeagueAPI:-StaticData-endpoints]].
 
 | Settings key | Data type | Info / Possible values |
 | -------- | --------- | --------------- |
 | `RiotAPI::SET_STATICDATA_LINKING` | `bool` | `true`, `false` |
 | `RiotAPI::SET_STATICDATA_LOCALE` | `string` | _Optional._ Language in which will will static data be returned. Supports only languages supported by region. |
-| `RiotAPI::SET_STATICDATA_VERSION` | `string` | _Optional._ Game version - when not provided newest version is used. You can get version list using `getStaticVersions` function. |
+| `RiotAPI::SET_STATICDATA_VERSION` | `string` | _Optional._ Game version - when not provided latest version is used. You can get version list using `getStaticVersions` function. |
 
 Only objects shown in table below will be used for automatic static data linking.
 
 | Linkable object | Link target |
 | --------------- | ----------- 
 | [`Objects\BannedChampion`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/BannedChampion.php) | `StaticChampion` |
-| [`Objects\ChampionDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/ChampionDto.php) | `StaticChampion` |
 | [`Objects\ChampionMasteryDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/ChampionMasteryDto.php) | `StaticChampion` |
 | [`Objects\CurrentGameParticipant`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/CurrentGameParticipant.php) | `StaticChampion` |
-| [`Objects\Mastery`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/Mastery.php) | `StaticMastery` |
-| [`Objects\MasteryDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/MasteryDto.php) | `StaticMastery` |
 | [`Objects\MatchReferenceDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/BannedChampion.php) | `StaticChampion` |
 | [`Objects\Participant`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/BannedChampion.php) | `StaticChampion` |
 | [`Objects\ParticipantDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/BannedChampion.php) | `StaticChampion` |
-| [`Objects\Rune`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/BannedChampion.php) | `StaticRune` |
-| [`Objects\RuneDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/BannedChampion.php) | `StaticRune` |
-| [`Objects\RuneSlotDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/BannedChampion.php) | `StaticRune` |
 | [`Objects\TeamBansDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/BannedChampion.php) | `StaticChampion` |
 
 ## Library initialization
@@ -32,12 +28,13 @@ use RiotAPI\RiotAPI;
 $api = new RiotAPI([
 	// ...
 	RiotAPI::SET_STATICDATA_LINKING => true,
+	RiotAPI::SET_DATADRAGON_INIT    => true,
 	// ...
 ]);
 ```
 
-And from now on, static data will be automatically linked to some specific objects
-shown above. You can easily access static data properties for these objects like this:
+And from now on, StaticData will be automatically linked to some specific objects listed above.
+You can easily access StaticData properties for these objects like this _(this specific example no longer works, but StaticData linking feature still works the same way)_:
 
 ```php
 //  ...
