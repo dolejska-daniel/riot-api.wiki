@@ -1,3 +1,5 @@
+> Version v3.0.0-rc.1
+
 First, you need to initialize the library - there are a few ways to do that:
   - [initialize by CDN version fetch](#initialize-by-cdn-version-fetch)
   - [initialize by region-specific CDN version fetch](#initialize-by-region-specific-cdn-version-fetch)
@@ -7,12 +9,13 @@ First, you need to initialize the library - there are a few ways to do that:
 
 Whole point of the library's initialization is to set DataDragon version, which is required in most of asset URLs.
 
+
 ## initialize by CDN version fetch
-```
+```php
+use RiotAPI\DataDragonAPI\DataDragonAPI;
+
 DataDragonAPI::initByCdn($settings);
-
 // or just
-
 DataDragonAPI::initByCdn();
 ```
 `$settings` is an array with custom [library settings](#library-settings).
@@ -21,12 +24,13 @@ This method fetches list of versions from DataDragon API and selects the latest 
 
 **This method makes `file_get_contents` request which consumes time.**
 
+
 ## initialize by region-specific CDN version fetch
-```
+```php
+use RiotAPI\DataDragonAPI\DataDragonAPI;
+
 DataDragonAPI::initByRegion($region_name, $settings);
-
 // or just
-
 DataDragonAPI::initByRegion($region_name);
 ```
 `$region_name` is a string constant from [`RiotAPI\Definitions\Region`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Definitions/Region.php).
@@ -37,12 +41,13 @@ This method fetches region specific version data from DataDragon API and selects
 
 **This method makes `file_get_contents` request which consumes time.**
 
+
 ## initialize by static version
-```
+```php
+use RiotAPI\DataDragonAPI\DataDragonAPI;
+
 DataDragonAPI::initByVersion($version, $settings);
-
 // or just
-
 DataDragonAPI::initByVersion($version);
 ```
 `$version` is a string containing required DataDragon CDN version. (eg. "8.2.1" or "7.23.1" ...)
@@ -51,10 +56,12 @@ DataDragonAPI::initByVersion($version);
 
 This method saves provided version and makes no requests.
 
-## initialize by RiotAPI static-data call
-```
-DataDragonAPI::initByApi($api, $settings);
 
+## initialize by RiotAPI static-data call
+```php
+use RiotAPI\DataDragonAPI\DataDragonAPI;
+
+DataDragonAPI::initByApi($api, $settings);
 // or just
 DataDragonAPI::initByApi($api);
 ```
@@ -64,14 +71,15 @@ DataDragonAPI::initByApi($api);
 
 This method makes one static-data request through RiotAPI. Requires valid API key.
 
-**This method makes `curl` request which consumes time.**
+**This method makes `file_get_contents` request which consumes time.**
+
 
 ## initialize by RiotAPI StaticRealmDto object
-```
+```php
+use RiotAPI\DataDragonAPI\DataDragonAPI;
+
 DataDragonAPI::initByRealmObject($realm, $settings);
-
 // or just
-
 DataDragonAPI::initByRealmObject($realm);
 ```
 `$realm` is an instance of [`RiotAPI\Objects\StaticData\StaticRealmDto`](https://github.com/dolejska-daniel/riot-api/blob/master/src/RiotAPI/Objects/StaticData/StaticRealmDto.php).
@@ -80,8 +88,8 @@ DataDragonAPI::initByRealmObject($realm);
 
 This method uses an existing `StaticRealmDto` object to initialize version and CDN link. Makes no requests.
 
-## Library settings
 
+## Library settings
 | Library settings key | Value | Description |
 | -------------------- | ----- | ----------- |
 | `DataDragonAPI::SET_ENDPOINT` | `string` `default "http://ddragon.leagueoflegends.com/cdn/"` | DataDragon CDN URL. |
