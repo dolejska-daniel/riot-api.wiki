@@ -1,4 +1,4 @@
-> Version v3.0.0-rc.1
+> Version v3.0.0
 
 StaticData endpoints provide you with easy way to transform StaticData into object instances and work with them.
 Almost all StaticData endpoints require DataDragonAPI to be initialized, if it's not initialized and StaticData call is initiated an exception is thrown.
@@ -17,7 +17,7 @@ use RiotAPI\LeagueAPI\LeagueAPI;
 
 $api = new LeagueAPI([
 	// ...
-	RiotAPI::SET_DATADRAGON_INIT => true,
+	LeagueAPI::SET_DATADRAGON_INIT => true,
 	// ...
 ]);
 ```
@@ -31,8 +31,8 @@ use RiotAPI\LeagueAPI\LeagueAPI;
 
 $api = new LeagueAPI([
 	// ...
-	RiotAPI::SET_DATADRAGON_INIT   => true,
-	RiotAPI::SET_DATADRAGON_PARAMS => [
+	LeagueAPI::SET_DATADRAGON_INIT   => true,
+	LeagueAPI::SET_DATADRAGON_PARAMS => [
 		// ...
 		DataDragonAPI::SET_DEFAULT_CLASS => "custom-class",
 		// ...
