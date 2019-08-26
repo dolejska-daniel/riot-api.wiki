@@ -1,43 +1,93 @@
-> Version v3.0.0-rc.1
+> Version v3.1.0
 
-This feature allows you to easily use this library in CLI mode. Below you can see general example of using the library in PHP CLI mode.
+This feature allows you to easily use this library in CLI mode.
+Below you can see general examples of library usage in console.
 
+## Options
 
-## Usage
-```bash
-php7.0 LeagueAPICLI.php [method name] [method params] [cli opts]
-```
+### Config file
+**This option is always required.**
 
-`method name` argument is name of the function you want to call, `method params` are space separated parameters for called function. For more information regarding methods and its parameters see [[resources and endpoints|LeagueAPI:-Resources-and-endpoints]] page.
+Option `--config PATH` (`-c PATH`) contains path to JSON configuration file.
+Configuration file contains JSON object containing settings to be passed to library when initializing it - it looks almost the same, as if you were using it normally in PHP.
 
-`cli opts` are options for the CLI itself, please see the table below:
+Please see [this wiki page](https://github.com/dolejska-daniel/riot-api/wiki/LeagueAPI:-How-to-begin) for complete list of library's settings.
 
-| Option           | Parameters    | Description |
-| ---------------- | ------------- | ----------- |
-| `--config`, `-c` | `string path` | ___Required.___ This parameter specifies path to configuration file. Please see [config argument section](#config-argument) for more details. |
-| `--output`, `-o` | `string path` | This parameter specifies path to output file. Please see [output argument section](#output-argument) for more details. |
-| `--help`, `-h`   | -             | Using this parameter, usage help will be printed. |
-
-
-### Config option
-This options requires `path` to library configuration file. Configuration file is PHP array in JSON, containing settings to passed to library when initializing it - it looks almost the same, as if you were using it normally in PHP:
-
-config.json:
+#### `config.json`
 ```json
 {
-    "SET_KEY"    : "API_KEY",
-    "SET_REGION" : "EUNE"
+	"SET_KEY"		: "YOUR_API_KEY",
+	"SET_REGION"		: "eune",
+	"SET_INTERIM"		: true,
+	"SET_CACHE_RATELIMIT"	: true
 }
 ```
 
+### Output file
+Option `--output PATH` (`-o PATH`) contains path to output file.
+Request result will be saved into this file instead of being output to `stdout`.
 
-#### Usage
-This example will call getChampions library function and it will output the result to `stdout`. In this case, `config.json` is located in the same directory as `LeagueAPICLI.php` - that won't usually be the case, so you will have to provide an absolute path to it.
+### Output formatting
+Option `--pretty` forces JSON output to be formatted before saving/printing it.
 
-```bash
-php7.0 LeagueAPICLI.php getChampions --config config.json
+## General usage
+```console
+root@localhost:~/riot-api/src/LeagueAPICLI# leagueapicli command [arguments] [options]
 ```
 
+- `command` - name of the function you want to call (or `namespace:command` identifier).
+- `arguments` - are space separated parameters for invoked method.
+For more information regarding methods and their parameters see [[LeagueAPI.php|https://github.com/dolejska-daniel/riot-api/blob/master/src/LeagueAPI/LeagueAPI.php]] file.
+- `options` - are options for the CLI itself.
 
-### Output option
-_More details TBA._
+## Usage examples
+
+### Initial help
+
+This command provides all the necessary information on CLI usage.
+
+**Console**:
+```console
+root@localhost:~/riot-api/src/LeagueAPICLI# leagueapicli help
+root@localhost:~/riot-api/src/LeagueAPICLI# leagueapicli help command
+```
+
+If `command` is specified then command-specific help is shown.
+
+### Command list
+
+List of all available commands and their namespaces can be printed out using:
+
+**Console**:
+```console
+root@localhost:~/riot-api/src/LeagueAPICLI# leagueapicli list
+root@localhost:~/riot-api/src/LeagueAPICLI# leagueapicli list namespace
+```
+
+If `namespace` is specified then only commands from the specified namespace are shown.
+Available namespaces:
+
+- `champion`
+- `champion-mastery`
+- `league`
+- `league-exp`
+- `match`
+- `spectator`
+- `static-data`
+- `status`
+- `summoner`
+- `third-party-code`
+- `tournament`
+
+### Command usage
+
+Library methods are invoked as follows (for full list of available methods see [Command list section](#command-list)):
+
+**Console**:
+```console
+root@localhost:~/riot-api/src/LeagueAPICLI# leagueapicli summoner:get-by-name "I am TheKronnY" --config ~/path/to/cfg.json
+root@localhost:~/riot-api/src/LeagueAPICLI# leagueapicli getSummonerByName "I am TheKronnY" --config ~/path/to/cfg.json
+```
+
+Result of successful request is valid JSON string (in specific cases it could be an integer, something else or nothing).
+Unsuccessful request results in termination of the script by raising corresponding exception.
