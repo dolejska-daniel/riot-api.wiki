@@ -91,3 +91,5 @@ root@localhost:~/riot-api/src/LeagueAPICLI# leagueapicli getSummonerByName "I am
 
 Result of successful request is valid JSON string (in specific cases it could be an integer, something else or nothing).
 Unsuccessful request results in termination of the script by raising corresponding exception.
+
+More usage examples for LeagueAPICLI can be found [here](https://github.com/dolejska-daniel/riot-api/blob/master/examples/LeagueAPICLI/README.md).
