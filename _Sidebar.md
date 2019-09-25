@@ -1,4 +1,5 @@
-* [[Homepage|home]]
+* [[Homepage|Home]]
+* [[Available versions|Available-versions]]
 * __LeagueAPI__
     * [[How to begin|LeagueAPI:-How-to-begin]]
     * [Usage examples](https://github.com/dolejska-daniel/riot-api/blob/master/examples/LeagueAPI/README.md)
