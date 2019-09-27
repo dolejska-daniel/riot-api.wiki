@@ -13,18 +13,18 @@
     </thead>
     <tbody>
         <tr>
-            <td colspan="2"><code>v4.x.x</code></td>
-            <td colspan="2"><code>>=7.1</code></td>
+            <td colspan="2"><img src="https://img.shields.io/badge/packagist-v4.x.x-blue.svg"/></td>
+            <td colspan="2"><img src="https://img.shields.io/badge/php->=7.1-blue.svg"/></td>
             <td>✔</td>
             <td>✔</td>
-            <td colspan="2"><a href="https://github.com/dolejska-daniel/riot-api">master</a></td>
+            <td colspan="2"><a href="https://github.com/dolejska-daniel/riot-api"><code>master</code></a></td>
         </tr>
         <tr>
-            <td colspan="2"><code>v3.x.x</code></td>
-            <td colspan="2"><code>>=7.0</code></td>
+            <td colspan="2"><img src="https://img.shields.io/badge/packagist-v3.x.x-blue.svg"/></td>
+            <td colspan="2"><img src="https://img.shields.io/badge/php-^7.0-blue.svg"/></td>
             <td>✔</td>
             <td>❌</td>
-            <td colspan="2"><a href="https://github.com/dolejska-daniel/riot-api/tree/v3">v3</a></td>
+            <td colspan="2"><a href="https://github.com/dolejska-daniel/riot-api/tree/v3-dev"><code>v3-dev</code></a></td>
         </tr>
     </tbody>
 </table>
