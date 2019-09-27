@@ -2,7 +2,7 @@
 * [[Available versions|Available-versions]]
 * __LeagueAPI__
     * [[How to begin|LeagueAPI:-How-to-begin]]
-    * [Usage examples _(non-wiki)_](https://github.com/dolejska-daniel/riot-api/blob/master/examples/LeagueAPI/README.md)
+    * [Usage examples 🔗](https://github.com/dolejska-daniel/riot-api/blob/master/examples/LeagueAPI/README.md)
     * [[Resources and endpoints|LeagueAPI:-Resources-and-endpoints]]
     * [[Rate limiting|LeagueAPI:-Rate-limiting]]
     * [[Cache providers|LeagueAPI:-Cache-providers]]
@@ -16,5 +16,5 @@
 * __DataDragonAPI__
     * [[How to begin|DataDragonAPI:-How-to-begin]]
     * [[Caching|DataDragonAPI:-Caching]]
-    * [Usage examples _(non-wiki)_](https://github.com/dolejska-daniel/riot-api/blob/master/examples/DataDragonAPI/README.md)
+    * [Usage examples 🔗](https://github.com/dolejska-daniel/riot-api/blob/master/examples/DataDragonAPI/README.md)
     * [[Usage example|DataDragonAPI:-Usage-example]]
