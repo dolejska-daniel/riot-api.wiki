@@ -22,6 +22,7 @@ System's temp directory (via [`sys_get_temp_dir()`](https://www.php.net/manual/e
 Implementation of Symfony `FilesystemAdapter` ([Symfony docs](https://symfony.com/doc/current/components/cache/adapters/filesystem_adapter.html)) accepts 3 arguments - `namespace`,  `defaultLifetime`,  `directory`.
 
 ```php
+use RiotAPI\LeagueAPI\Definitions\Cache;
 use Symfony\Component\Cache\Adapter\FilesystemAdapter;
 
 // Cache provider control class
@@ -75,6 +76,7 @@ Implementation of Symfony `MemcachedAdapter` ([Symfony docs](https://symfony.com
 Since we already created the client before, we just need to set up the parameter array (just like before):
 
 ```php
+use RiotAPI\LeagueAPI\Definitions\Cache;
 use Symfony\Component\Cache\Adapter\MemcachedAdapter;
 
 // Cache provider control class
@@ -88,8 +90,8 @@ $leagueapiParams = [
 // Cache provider params for DataDragonAPI library instance
 $datadragonParams = [
 	$memcachedClient,            // Memcached client
+	Cache::DATADRAGON_NAMESPACE, // cache namespace
 	Cache::LIFETIME,             // default lifetime
-	Cache::getDirectoryPath()    // target cache directory
 ];
 ```
 
