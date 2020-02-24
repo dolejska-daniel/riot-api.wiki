@@ -92,7 +92,7 @@ This method uses an existing `StaticRealmDto` object to initialize version and C
 ## Library settings
 | Library settings key | Value | Description |
 | -------------------- | ----- | ----------- |
-| `DataDragonAPI::SET_ENDPOINT` | `string` `default "http://ddragon.leagueoflegends.com/cdn/"` | DataDragon CDN URL. |
+| `DataDragonAPI::SET_ENDPOINT` | `string` `default "http://ddragon.leagueoflegends.com/cdn/"` | DataDragon CDN URL. [You can use local DD files.](https://github.com/dolejska-daniel/riot-api/issues/66) |
 | `DataDragonAPI::SET_VERSION` | `string` | DataDragon CDN version. |
 | `DataDragonAPI::SET_CUSTOM_IMG_ATTRS` | `array` | Array containing custom attributes for every created `<img>` tag. |
 | `DataDragonAPI::SET_DEFAULT_CLASS` | `string` `default "dd-icon"` | Default class for all `<img>` tags. |
