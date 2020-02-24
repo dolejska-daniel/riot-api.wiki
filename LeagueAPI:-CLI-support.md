@@ -27,6 +27,17 @@ Please see [this wiki page](https://github.com/dolejska-daniel/riot-api/wiki/Lea
 Option `--output PATH` (`-o PATH`) contains path to output file.
 Request result will be saved into this file instead of being output to `stdout`.
 
+### Extended format
+Option `--extend` (`-x`) modifies format of the output - instead of only request result being returned, request headers are also returned.
+New output format then looks like:
+
+```json
+{
+    "headers": {},
+    "result": {},
+}
+```
+
 ### Output formatting
 Option `--pretty` forces JSON output to be formatted before saving/printing it.
 
