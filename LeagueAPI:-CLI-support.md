@@ -29,9 +29,10 @@ Request result will be saved into this file instead of being output to `stdout`.
 
 ### Extended format
 Option `--extend` (`-x`) modifies format of the output - instead of only request result being returned additional information is also provided:
-    - HTTP response headers (in `headers`)
-    - Current API key limits (in `limits`)
-    - Response data itself (in `response`)
+  - HTTP response headers (in `headers`)
+  - Current API key limits (in `limits`)
+  - Response data itself (in `response`)
+
 New output format then looks like:
 
 ```json
