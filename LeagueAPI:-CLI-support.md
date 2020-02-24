@@ -43,6 +43,55 @@ New output format then looks like:
 }
 ```
 
+Real example:
+
+```json
+{
+    "headers": {
+        "Content-Type": "application\/json;charset=utf-8",
+        "Date": "Mon, 24 Feb 2020  20:54:12 GMT",
+        "Vary": "Accept-Encoding",
+        "X-App-Rate-Limit": "20:1,100:120",
+        "X-App-Rate-Limit-Count": "1:1,3:120",
+        "X-Method-Rate-Limit": "1600:60",
+        "X-Method-Rate-Limit-Count": "2:60",
+        "X-Riot-Edge-Trace-Id": "2ea80fee-4357-4dda-b106-3cd1737527a7",
+        "Content-Length": "299",
+        "Connection": "keep-alive"
+    },
+    "limits": {
+        "app": {
+            "1": {
+                "used": 1,
+                "limit": 20,
+                "expires": 1582577653
+            },
+            "120": {
+                "used": 3,
+                "limit": 100,
+                "expires": 1582577772
+            }
+        },
+        "method": {
+            "60": {
+                "used": 2,
+                "limit": 1600,
+                "expires": 1582577712
+            }
+        }
+    },
+    "result": {
+        "id": "klbHI4JuYqcnAOqIrwOHMVQ-I94gQ3tHOaf1wFlr8L_u6to",
+        "accountId": "FxvRRw0ysD-d225YklbrnDaij_sTGtdcMi7O8TBGgRNDIQ",
+        "puuid": "Fg3oXC12fgUFmsL5KrKaxartmQCI437lsvHn2Mxn8NfsjMlkzRBi8iyAC_TGWsDmam6P4hjELYWtaA",
+        "name": "I am TheKronnY",
+        "profileIconId": 540,
+        "revisionDate": 1582577312000,
+        "summonerLevel": 158
+    }
+}
+```
+
 ### Output formatting
 Option `--pretty` forces JSON output to be formatted before saving/printing it.
 
