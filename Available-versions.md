@@ -22,7 +22,7 @@
         <tr>
             <td colspan="2"><img src="https://img.shields.io/badge/packagist-v3.x.x-blue.svg"/></td>
             <td colspan="2"><img src="https://img.shields.io/badge/php-^7.0-blue.svg"/></td>
-            <td>✔</td>
+            <td>❌</td>
             <td>❌</td>
             <td colspan="2"><a href="https://github.com/dolejska-daniel/riot-api/tree/v3-dev"><code>v3-dev</code></a></td>
         </tr>
